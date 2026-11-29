@@ -9,13 +9,15 @@ QDES helps humans and AI agents build reliable software, preserve project knowle
 Copy this into your development agent:
 
 ```text
-I want to use QDES. Read https://github.com/qvisty/qdes/blob/main/START_HERE.md and help me get started.
+I want to use QDES. Read https://github.com/qvisty/qdes/ and help me get started.
 ```
 
 Dansk:
 ```text
-Jeg vil anvende QDES. Læs https://github.com/qvisty/qdes/blob/main/START_HERE.md og hjælp mig i gang.
+Jeg vil anvende QDES. Læs https://github.com/qvisty/qdes/ og hjælp mig i gang.
 ```
+
+Agents: read [START_HERE.md](START_HERE.md) first and follow its routing instructions; the repository URL is sufficient as the entry point.
 
 The agent checks its context, chooses the relevant workflow, asks only necessary questions and uses the available tools. If it cannot read the repository, provide the files or a verified local copy. No automatic permissions are granted.
 
@@ -24,7 +26,7 @@ The agent checks its context, chooses the relevant workflow, asks only necessary
 - [Standard](STANDARD.md): correctness, 14 invariants, risk, evidence, quality and learning
 - [Standalone bootstrap](STANDALONE_BOOTSTRAP.md) and [templates](templates/README.md)
 - [Adoption](ADOPTION.md)
-- [Human-AI collaboration](modules/HUMAN_AI_COLLABORATION.md) and [Living Brain template](templates/LIVING_BRAIN.md)
+- [Human-AI collaboration: decision cards and step-by-step cards](modules/HUMAN_AI_COLLABORATION.md) and [Living Brain template](templates/LIVING_BRAIN.md)
 - [Claude Code](adapters/CLAUDE_CODE.md) and [Codex](adapters/CODEX.md)
 - [Practical examples](examples/README.md)
 - [Changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md), [MIT license](LICENSE)
