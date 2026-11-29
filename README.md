@@ -1,4 +1,6 @@
 # QDES — Q Digital Engineering Standard
+
+**QDES er den åbne, fælles udviklingsstandard for alle; QDEP er min personlige profil oven på QDES.**
 **Version 2.0.0 · MIT · Independent, technology-neutral AI-assisted software engineering**
 
 QDES helps humans and AI agents build reliable software, preserve project knowledge and collaborate effectively. No private repository, paid template, specific language or AI provider is required.
