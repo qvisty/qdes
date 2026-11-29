@@ -1,0 +1,2 @@
+# Agentinstruks
+Adopteret QDES-revision: [commit/link]. Læs lokale krav, beslutninger, mandat og Living Brain. Kontrollér faktisk git og tests. Afgræns opgaven, risiko og accept. Håndhæv invarianter i kode/data/rettigheder, test negative scenarier. Dokumentér evidens, begrænsninger og næste handling. Opdatér autoritative kilder først. Ingen nye rettigheder, udgifter eller deployment uden mandat. Brug samarbejdsprofil eller QDES-defaults. Ingen hemmeligheder.
