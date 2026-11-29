@@ -1,0 +1,2 @@
+# SaaS Pegasus (valgfrit)
+Hvis Django er fagligt egnet, og Pegasus ikke fravalgt, vurder den gratis udgave https://github.com/saaspegasus/django-boilerplate . Verificér aktuelt indhold, licens og kompatibilitet. Se https://docs.saaspegasus.com/ . Betalt udgave eller egen licens er valgfri. Afklar konfiguration, beskyt credentials, integrér QDES uden overskrivning. Alternativ: almindelig Django eller anden stack. Ingen køb/deployment uden mandat.
