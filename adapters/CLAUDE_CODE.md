@@ -1,0 +1,2 @@
+# Claude Code
+Brug CLAUDE.md som indgang til fælles AGENTS-regler eller eksisterende struktur. Ved faktisk adgang til AskUserQuestion: brug valgkort; hvis separat kommentar eller svar uden valg ikke understøttes, tilbyd fri tekst i chatten. Ved praktiske ejerhandlinger anvend native vejledningsvisning hvis den findes og er tilladt; ellers ét trin ad gangen. Ingen krav om Artifact, hosting eller ny database. Kontrollér værktøjsadgang og mandat; native memory er kontekst, ikke autorisation.
