@@ -1,2 +1,2 @@
-# Bidrag
-Opret issue eller PR med problem, foreslået ændring, begrundelse, evidens og begrænsninger. Hold forslag generiske; ingen private projektdata eller hemmeligheder. Normative ændringer kræver vedligeholderreview og versionshistorik. Ændr ikke gamle versionslåste referencer. MIT gælder originalt QDES-indhold, ikke tredjepartsprodukter.
+# Contributing
+Open an issue or PR with problem, proposed change, rationale, evidence and limitations. Keep proposals generic; no private project data or secrets. Normative changes require maintainer review and a version history. Do not alter old pinned references. MIT applies to original QDES content, not third-party products. English is the source language; collaboration and project documentation follow user preferences.
