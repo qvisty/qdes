@@ -1,5 +1,5 @@
-# Invarianter
-Vurder INV-001 til INV-014 i QDES; dokumentér begrundede fravalg. Tilføj projektspecifikke regler.
-| Lokalt ID | QDES-ID | Krav | Risiko | Ejer/kilde | Håndhævelse | Negativ test | Status/evidens |
+# Invariants
+Assess INV-001 through INV-014 in QDES; document justified exclusions. Add project-specific rules.
+| Local ID | QDES ID | Requirement | Risk | Owner/source | Enforcement | Negative test | Status/evidence |
 |---|---|---|---|---|---|---|---|
-Ukendt er ikke godkendt. Krav er ikke bevis på implementering.
+Unknown is not approved. Requirements are not proof of implementation.
