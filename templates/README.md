@@ -1,2 +1,2 @@
-# Projektskabeloner
-Kopiér eller integrér kun relevante filer. AGENTS.md og CLAUDE.md er alternative indgange til samme regler, ikke separate standarder. PRD/plan/status kan samles i små projekter. LIVING_BRAIN.md er afledt kontekst. Placér autoritative dokumenter i docs/ eller eksisterende struktur; tilpas links. Ingen skabelon er bevis på implementering.
+# Project templates
+Copy or integrate only relevant files. AGENTS.md and CLAUDE.md are alternative entry points to the same rules, not separate standards. PRD/plan/status may be combined in small projects. LIVING_BRAIN.md is derived context. Place authoritative documents in docs/ or existing structure; adjust links. No template is evidence of implementation.
