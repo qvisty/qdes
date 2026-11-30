@@ -1,11 +1,11 @@
-# Generiske eksempler
-## App: gemme en note offline
-Invariant: accepteret note må ikke forsvinde lydløst. Håndhævelse: atomisk lokal lagring, eksplicit fejl, recovery. Test: afbryd skrivning og genstart. En bestået test er evidens for det testede tilfælde, ikke universel garanti.
-## Web: adgang til dokumenter
-Invariant: bruger A kan ikke læse bruger B's dokument. Håndhævelse i serverens autorisation, ikke kun skjult knap. Test direkte API-kald med forkert ejer.
+# Generic examples
+## App: saving an offline note
+Invariant: an accepted note must not disappear silently. Enforcement: atomic local persistence, explicit failure, recovery. Test: interrupt writing and restart. A passing test is evidence for the tested case, not a universal guarantee.
+## Web: document access
+Invariant: user A cannot read user B's document. Enforce server-side authorization, not merely a hidden button. Test direct API requests with the wrong owner.
 ## Integration: retry
-Invariant: et gentaget kald må ikke oprette dobbelt faktura. Idempotensnøgle og reconciliation; test samtidige retries.
-## Overdragelse
-Ny agent læser Living Brain, sammenholder status med git/test, opdager forældet påstand og retter autoritativ status før videre arbejde.
-## Valgkort
-Anbefaling først med begrundelse, et reelt alternativ, Andet og separat valgfri kommentar. Kommentar alene er ikke accept.
+Invariant: a repeated request must not create a duplicate invoice. Idempotency key and reconciliation; test concurrent retries.
+## Handoff
+A new agent reads Living Brain, compares status with git/tests, detects a stale claim and corrects authoritative status before continuing.
+## Decision card
+Recommendation first with reasoning, a genuine alternative, Other and a separate optional comment. A comment alone is not acceptance.
