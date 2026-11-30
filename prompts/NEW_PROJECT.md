@@ -1,2 +1,2 @@
-# Nyt projekt
-Afklar problem, brugere, MVP, ikke-mål, succes og risiko. Vurder tilgængelig starter og stack. Efter nødvendig retningsgodkendelse anvend Standalone Bootstrap eller tilsvarende starter, etabler krav, arkitektur, plan, invarianter, tests og Living Brain. Ingen produktkode før væsentlige valg er afklaret.
+# New project
+Clarify problem, users, MVP, non-goals, success and risk. Assess available starter and stack. After necessary approval of direction, use Standalone Bootstrap or an equivalent starter, establish requirements, architecture, plan, invariants, tests and Living Brain. No product code before material choices are resolved.
