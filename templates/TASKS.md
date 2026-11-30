@@ -1,5 +1,5 @@
-# Arbejdsplan
-Milepæl: [ ]
-| ID | Opgave | Krav/risiko | Accept | Status | Evidens/næste skridt |
+# Work plan
+Milestone: [ ]
+| ID | Task | Requirement/risk | Acceptance | Status | Evidence/next step |
 |---|---|---|---|---|---|
-Arbejd i små verificerbare dele. Ingen automatisk scopeudvidelse.
+Work in small verifiable increments. No automatic scope expansion.
