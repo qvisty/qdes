@@ -1,7 +1,7 @@
-# Arkitektur
-Kontekst og begrænsninger: [ ]
-Alternativer og begrundet stackvalg: [ ]
-Komponenter, dataflow, tillidsgrænser og sideeffekter: [ ]
-Invarianters håndhævelsespunkter: [ ]
-Drift, afhængigheder, sikkerhed og rollback: [ ]
-Åbne tekniske forsøg: [ ]
+# Architecture
+Context and constraints: [ ]
+Alternatives and justified stack choice: [ ]
+Components, data flow, trust boundaries and side effects: [ ]
+Invariant enforcement points: [ ]
+Operations, dependencies, security and rollback: [ ]
+Open technical experiments: [ ]
