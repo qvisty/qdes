@@ -1,2 +1,2 @@
-# Genstart
-Identificér gammelt og nyt repo. Gammelt repo læses, ændres ikke. Kortlæg faktisk adfærd, krav, tests, fejl og erfaringer med revisionsreferencer. Skeln observeret adfærd fra godkendte nye krav. Afklar ny retning, anvend tilgængelig starter eller Standalone Bootstrap. Genbrug kode kun efter faglig og licensmæssig vurdering.
+# Reboot
+Identify old and new repositories. Read the old repository without changing it. Map actual behavior, requirements, tests, bugs and lessons with revision references. Distinguish observed behavior from approved new requirements. Clarify new direction, use an available starter or Standalone Bootstrap. Reuse code only after technical and licensing assessment.

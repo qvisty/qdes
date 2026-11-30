@@ -1,2 +1,2 @@
 # Codex
-Brug AGENTS.md og projektets autoritative dokumenter. Kontrollér gældende sandbox/permissions. Brug native valgkontrol hvis faktisk tilgængelig, ellers nummererede muligheder og fritekst uden tvunget valg. Ved praktiske ejerhandlinger giv ét trin ad gangen med verificeret link og forventet resultat. Ingen påstand om tool-understøttelse uden test.
+Use AGENTS.md and authoritative project documents. Verify applicable sandbox/permissions. Use native choice controls if actually available, otherwise numbered options and free text without forced selection. For practical owner actions provide one step at a time with a verified link and expected result. Do not claim tool support without testing.

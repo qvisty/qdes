@@ -1,7 +1,7 @@
-# Verificeret status
-Dato, branch/commit og miljø: [ ]
-Implementeret: [ ]
-Verificeret (tests og referencer): [ ]
-Ikke-kørt/ukendt/blokeret: [ ]
-Resterende risici: [ ]
-Næste handling: [ ]
+# Verified status
+Date, branch/commit and environment: [ ]
+Implemented: [ ]
+Verified (tests and references): [ ]
+Not run/unknown/blocked: [ ]
+Remaining risks: [ ]
+Next action: [ ]

@@ -1,7 +1,7 @@
-# Produktkrav
-Formål: [ ]
-Brugere og vigtigste arbejdsgange: [ ]
-MVP og ikke-mål: [ ]
-Succeskriterier: [ ]
-Krav: ID, beskrivelse, acceptkriterium, risiko, status, kilde.
-Rammer, åbne spørgsmål og godkendelser: [ ]
+# Product requirements
+Purpose: [ ]
+Users and key workflows: [ ]
+MVP and non-goals: [ ]
+Success criteria: [ ]
+Requirements: ID, description, acceptance criterion, risk, status, source.
+Constraints, open questions and approvals: [ ]

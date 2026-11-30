@@ -1,4 +1,4 @@
-# Beslutninger
-| ID/dato | Status | Beslutning | Alternativer og begrundelse | Evidens | Godkendt af | Genbesøg |
+# Decisions
+| ID/date | Status | Decision | Alternatives and rationale | Evidence | Approved by | Revisit |
 |---|---|---|---|---|---|---|
-Registrér adopteret QDES-revision, mandat og brugerprofil. Skeln forslag fra godkendelse.
+Record adopted QDES revision, authority and user profile. Distinguish proposals from approval.

@@ -1,2 +1,2 @@
 # Review
-Læsende gennemgang af arkitektur, sikkerhed, stabilitet, risiko, invarianter, håndhævelse, tests og hukommelse. Underbyg fund med konkret evidens eller markér ukendt. Prioritér alvor, værdi og indsats. Ingen ændring uden særskilt godkendelse.
+Read-only assessment of architecture, security, stability, risk, invariants, enforcement, tests and memory. Support findings with concrete evidence or mark unknown. Prioritize severity, value and effort. No changes without separate approval.

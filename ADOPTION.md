@@ -1,10 +1,10 @@
-# Genbrug og indførelse
-1. Ejer godkender adoption i konkret projekt; pin STANDARD.md til commit. Ingen global automatisk aktivering.
-2. Kortlæg eksisterende filer, native memory, CI, rettigheder, risici og faktisk status. Genbrug tilsvarende struktur; ingen tvungen dokumentmængde.
-3. Opret eller tilpas Living Brain ud fra skabelon, opdater aktive agentinstrukser med start/vedligeholdelse/DoD, dokumenter beslutningen.
-4. Vælg relevante invarianter, krav-ID'er, håndhævelse og test. Mål baseline og etabler proportionale kontroller. Krævede CI-checks og branchbeskyttelse kræver faktisk konfiguration og mandat.
-5. Udfør lille vertikal opgave, dokumenter evidens, overdrag til ny agent uden chats. Test stale status og modstridende kilder.
-6. Evaluer tidsforbrug, gentagelser, regressioner, testsporbarhed og friktion. Foreslå forbedringer til fælles standard; ejer godkender nye versioner.
+# Reuse and adoption
+1. The owner approves adoption in a specific project; pin STANDARD.md to a commit. No global automatic activation.
+2. Map existing files, native memory, CI, permissions, risks and actual status. Reuse equivalent structures; no mandatory document count.
+3. Create or adapt Living Brain from the template, update active agent instructions for startup/maintenance/DoD and document the decision.
+4. Select relevant invariants, requirement IDs, enforcement and tests. Measure a baseline and establish proportional controls. Required CI checks and branch protection need actual configuration and authority.
+5. Perform a small vertical task, document evidence, hand off to another agent without chats. Test stale status and conflicting sources.
+6. Evaluate time, repetition, regressions, test traceability and friction. Propose improvements to the shared standard; the owner approves new versions.
 
-## Genanvendelig startprompt
-Adoptér Q Digital Engineering Standard v2 i dette projekt efter godkendt scope. Læs versionslåst standard og eksisterende instrukser; kortlæg før ændring. Genbrug dokumenter, etabler kort Living Brain, bind krav til evidens og teknisk håndhævelse, og opdater agentinstrukser. Ingen produktændringer, udgifter, deployment eller udvidelse af mandat alene ved adoption. Rapportér faktiske resultater, afvigelser og næste handling.
+## Reusable starting prompt
+Adopt Q Digital Engineering Standard v2 in this project within approved scope. Read the pinned standard and existing instructions; map before changing. Reuse documents, establish a short Living Brain, connect requirements to evidence and technical enforcement, and update agent instructions. No product changes, spending, deployment or expansion of authority merely through adoption. Report actual results, deviations and next action.

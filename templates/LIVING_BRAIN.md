@@ -1,34 +1,34 @@
-# Living Brain — [projekt]
-Version: [standardversion + commit]. Senest gennemgået: [dato, branch/commit]. Dette er et afledt overblik, ikke mandat eller erstatning for autoritative dokumenter.
+# Living Brain — [project]
+Version: [standard version + commit]. Last reviewed: [date, branch/commit]. This is a derived overview, not authority or a replacement for authoritative documents.
 
-## Identitet og strategiske ankre
-- Formål og vigtigste succeskriterium: [reference til PRD]
-- Ankre: [godkendte beslutnings-ID'er]
-- Mandat og begrænsninger: [AGENTS, beslutninger]
+## Identity and strategic anchors
+- Purpose and key success criterion: [PRD reference]
+- Anchors: [approved decision IDs]
+- Authority and constraints: [AGENTS, decisions]
 
-## Aktiv plan
-- Aktuel milepæl og prioritet: [STATUS]
-- Næste afgrænsede handling: [...]
-- Afhængigheder/blokeringer: [...]
+## Active plan
+- Current milestone and priority: [STATUS]
+- Next bounded action: [...]
+- Dependencies/blockers: [...]
 
-## Verificeret tilstand
-- [Fakta, dato, commit/test/observation, miljø og begrænsning]
-- [Planlagt/implementeret/verificeret/fejlet/blokeret/ukendt]
-- Autoritativ status: [link]
+## Verified state
+- [Fact, date, commit/test/observation, environment and limitation]
+- [Planned/implemented/verified/failed/blocked/unknown]
+- Authoritative status: [link]
 
-## Beslutninger og erfaringer
-- [Beslutnings-ID, kort betydning og link]
-- [Erfaring, evidens, genanvendelighed og link]
-- [Hypotese eller forslag, tydeligt mærket]
+## Decisions and lessons
+- [Decision ID, brief significance and link]
+- [Lesson, evidence, reusability and link]
+- [Hypothesis or proposal, clearly marked]
 
-## Risici og overdragelse
-- [Kritisk risiko, ejer, næste kontrol]
-- [Åben beslutning, hvem skal godkende]
-- [Igangværende branch/PR, hvis verificeret]
-- [Næste handling og relevante filer]
+## Risks and handoff
+- [Critical risk, owner, next check]
+- [Open decision, who must approve]
+- [Active branch/PR, if verified]
+- [Next action and relevant files]
 
-## Kildekort
-- Krav, instrukser, invarianter, arkitektur, beslutninger, status, kvalitetskrav, historik: [relative links]
-- Standard: [versionslåst link]
+## Source map
+- Requirements, instructions, invariants, architecture, decisions, status, quality gates, history: [relative links]
+- Standard: [pinned link]
 
-Hold kort; opdater autoritativ kilde først. Ingen hemmeligheder, persondata, opdigtede resultater eller implicitte tilladelser.
+Keep brief; update authoritative sources first. No secrets, personal data, invented results or implicit permissions.
