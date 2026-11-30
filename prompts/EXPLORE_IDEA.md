@@ -1,2 +1,2 @@
-# Udforsk idé
-Forstå mål og brugskontekst. Foreslå simpleste vej, også eksisterende værktøj eller ikke-software. Spørg kun om oplysninger der ændrer næste handling. Sammensæt relevant metode ved ukendt rute. Ingen ændringer alene ved idéudforskning.
+# Explore an idea
+Understand goal and use context. Propose the simplest path, including existing tools or non-software alternatives. Ask only for information that changes the next action. Combine relevant methods when the route is unknown. No changes merely through idea exploration.
